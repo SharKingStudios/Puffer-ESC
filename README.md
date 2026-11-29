@@ -2,7 +2,7 @@
   <img src="./Renders/Output/FishName.png" alt="Puffer ESC Banner" width="100%"/>
 </p>
 
-# Puffer ESC — A Ridiculous Little Combat Robot ESC
+# Puffer ESC - A Ridiculous Little Combat Robot ESC
 
 ### Named for what it will do to your battery.
 
@@ -10,7 +10,7 @@ Puffer is a compact, three-phase brushless ESC designed to push the limits of cu
 
 Rather than using a single MOSFET per switching position, Puffer uses three in parallel, bringing the total to **18 MOSFETs on a 75 × 30 mm PCB**. The goal is to reduce conduction losses and improve current handling without significantly increasing the footprint of the ESC.
 
-Of course, throwing more MOSFETs at the problem doesn't magically make this a 300A ESC. Actual performance will depend on PCB resistance, current sharing, switching losses, and thermal management.
+Of course, throwing more MOSFETs at the problem doesn't magically make this a 300A ESC. Actual performance is still limited by PCB resistance, current sharing, switching losses, and thermal management.
 
 But 18 MOSFETs on a tiny PCB looks ridiculous, and that's reason enough to try it.
 
